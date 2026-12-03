@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <link rel="stylesheet" href="style.css">
+    <title>Tushar Sharma – Portfolio</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+    <header>
+        <div class="wrap">
+            <nav>
+                <a class="logo" href="#top">Tushar Sharma</a>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><button class="toggle" id="t" aria-label="Switch light or dark mode">◐</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="top">
+        <div class="wrap hero">
+            <div>
+                <h1>Hi, I’m Tushar Rajesh Sharma. I build things people enjoy using.</h1>
+                <p>I’m a developer who turns ideas into clean, working projects. Take a look at
+                    what I’ve made.</p>
+                <div class="btns"><a class="btn main" href="#projects">View my work</a><a class="btn ghost"
+                        href="#contact">Contact me</a></div>
+            </div>
+            <div class="photo">
+                <img src="images/Tushar.png" alt="Tushar Sharma">
+            </div>
+        </div>
+
+        <section id="about">
+            <div class="wrap about">
+                <div>
+                    <h2>About me</h2>
+                    <p>I'm a B.Sc. IT student and aspiring Full-Stack Developer who enjoys turning ideas into functional
+                        web applications. Passionate about coding, problem-solving, and exploring new technologies, I'm
+                        constantly building projects and sharpening my skills in JavaScript, React, and Node.js.</p>
+                    <p>I believe the best way to learn technology is to build something with it—and I'm always looking
+                        for my next idea to bring to life.
+                    </p>
+                    <div class="btns" style="margin-top:20px">
+                        <a class="btn main" href="resume.pdf" target="_blank" rel="noopener">View resume</a>
+                        <a class="btn ghost" href="resume.pdf" download="Tushar-Sharma-Resume.pdf">Download resume</a>
+                    </div>
+                </div>
+                <div class="facts">
+                    <div><span>Location</span><span>Maharashtra, India</span></div>
+                    <div><span>Education</span><span>B.Sc. IT</span></div>
+                    <div><span>Focus</span><span>Full-Stack Web Development</span></div>
+                    <div><span>Status</span><span>Open to work</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <div class="wrap">
+                <h2>Projects</h2>
+                <p class="lead">A few things I’ve built. Each one has a live demo and the code.</p>
+                <div class="projects">
+                    <article class="card">
+                        <div class="thumb"><img src="images/spotifyimg.png" alt=""></div>
+                        <div class="body">
+                            <h3>Spotify </h3>
+                            <p>• Built a responsive music player &nbsp;&nbsp;&nbsp;interface inspired by Spotify </p>
+                            <p> • Implemented play/pause controls, &nbsp;&nbsp;&nbsp;song navigation, and synchronized &nbsp;&nbsp;&nbsp;playback progress.</p>
+                            <p> • Practised DOM manipulation and &nbsp;&nbsp;&nbsp;JavaScript event handling to create &nbsp;&nbsp;&nbsp;interactive features.</p>
+                            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                            <div class="links"><a href="https://spotify-clone-iota-liard.vercel.app/" target="_blank">Live demo</a><a href="https://github.com/tusharsharma3047-ui/Spotify-Clone">Source code</a></div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="thumb">Project 2</div>
+                        <div class="body">
+                            <h3>Project name</h3>
+                            <p>One line on the problem you solved.</p>
+                            <div class="tags"><span>React</span><span>API</span></div>
+                            <div class="links"><a href="#">Live demo</a><a href="#">Source code</a></div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="thumb">Project 3</div>
+                        <div class="body">
+                            <h3>Project name</h3>
+                            <p>One line on what you learned building it.</p>
+                            <div class="tags"><span>Python</span><span>SQL</span></div>
+                            <div class="links"><a href="#">Live demo</a><a href="#">Source code</a></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <div class="wrap">
+                <h2>Skills and tools</h2>
+                <p class="lead">What I work with most.</p>
+                <div class="skills">
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Python</span><span>Git</span><span>SQL</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="wrap">
+                <h2>Let’s work together</h2>
+                <p class="lead">Have a project, internship, or job in mind? Send me a message and I’ll reply soon.</p>
+                <div class="btns"><a class="btn main" href="mailto:tusharsharma3047@gmail.com">Email me</a><a class="btn ghost"
+                        href="https://www.linkedin.com/in/tushar-sharma-dev/">LinkedIn</a><a class="btn ghost"
+                        href="https://github.com/tusharsharma3047-ui">GitHub</a></div>
+            </div>
+        </section>
+    </main>
+    <footer>© 2026 Tushar Sharma</footer>
+
+    <script>
+        document.getElementById('t').addEventListener('click', function () {
+            var r = document.documentElement, d = r.getAttribute('data-theme');
+            var dark = d ? d === 'dark' : matchMedia('(prefers-color-scheme:dark)').matches;
+            r.setAttribute('data-theme', dark ? 'light' : 'dark');
+        });
+    </script>
+</body>
+
+</html>
